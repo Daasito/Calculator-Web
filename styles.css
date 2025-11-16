@@ -1,0 +1,108 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+
+
+ body{
+  background-color: #fff;
+  color: #fff;
+  font-family: 'Doto', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  display: grid;
+  place-items: center; /* centra vertical y horizontal */
+  height: 100vh;
+}
+
+header{
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  padding: 0;
+}
+header h1{
+  color: #333;
+  text-shadow: 0 5px 30px #333;
+  font-weight: bolder;
+}
+
+.nums_btn {
+  font-family: 'Doto', Tahoma, Geneva, Verdana, sans-serif;;
+  font-size: 50px;
+  font-weight: 700;
+  background-color: #7b2;
+  box-shadow: 0 1px 10px #7b2;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  width: 100px;
+  height: 100px;
+  margin: 2px;
+  transition: all 0.5s ;
+  cursor: pointer;
+
+}
+
+.nums_btn:hover{
+  transform: scale(1.1);
+  background-color: #07f; 
+  box-shadow: 0 5px 30px #07f;
+  
+}
+
+.btns{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  margin: 10px;
+  width: 100px;
+}
+
+.op_btn{
+  font-family: 'Doto', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  background-color: #f72;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  width: 100px;
+  height: 100px;
+  margin: 2px;
+box-shadow: 0 1px 15px #f72;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.op_btn:hover{
+  transform: scale(1.1);
+  background-color: #07f; 
+  box-shadow: 0 5px 30px #07f;
+}
+
+
+input{
+  font-family: 'Doto', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 80px;
+  background-color: #333;
+  color: #7b2;
+  box-shadow: 0 2px 30px #333;
+  height: 100px;
+  width: 410px;
+  margin-left: 11px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 15px;
+  cursor:default;
+  text-align: right;
+  text-shadow: 0 2px 40px #7b2 ;
+}
+
+section{
+  background-color: #111;
+  box-shadow: 0 2px 30px #111;
+  max-height: fit-content;
+  max-width: fit-content;
+  padding: 20px;
+  padding-top: 30px;
+  padding-right: 30px;
+  border-radius: 30px;
+  margin-left: 20px;
+}
